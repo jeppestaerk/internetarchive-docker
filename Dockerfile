@@ -1,6 +1,6 @@
 ARG BASE_IMAGE=python
-ARG BASE_VERSION=3.15.2-alpine3.24
-ARG BASE_DIGEST=sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+ARG BASE_VERSION=3.15.3-alpine3.24
+ARG BASE_DIGEST=sha256:550c6ac9dec1fe3330ce2d0e5532f1455f3ef81b16a4b0c23f41e7ea19edf919
 
 # Pinned by digest as well as tag, so a rebuild cannot silently pick up a
 # different base image. Renovate keeps the pair in sync.
